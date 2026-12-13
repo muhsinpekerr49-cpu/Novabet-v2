@@ -1,1 +1,70 @@
+.status {
+  color: #d7ad52;
+  font-size: 10px;
+  font-weight: 800;
+}
 
+.sports {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 12px;
+}
+
+.sport {
+  padding: 17px 10px;
+  border: 1px solid #293247;
+  border-radius: 12px;
+  background: #111827;
+  color: #e8ebf2;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.sport span { font-size: 25px; }
+
+.sport.selected {
+  border-color: #d7ad52;
+  color: #e7bd65;
+  background: #1d2432;
+}
+
+.empty {
+  text-align: center;
+  padding: 35px 20px;
+  margin: 15px 0;
+  background: #111827;
+  border: 1px solid #293247;
+  border-radius: 15px;
+  color: #d7ad52;
+}
+
+.empty h3, .empty h2 { color: #f5f6fa; }
+
+.game-empty { margin-top: 30px; }
+
+.support {
+  gap: 15px;
+  margin-top: 25px;
+  padding: 18px;
+  border: 1px solid #3a3540;
+  border-radius: 14px;
+  background: #171d2a;
+  color: #d7ad52;
+}
+
+.support p { margin: 5px 0 0; font-size: 13px; }
+
+footer {
+  text-align: center;
+  color: #737e91;
+  font-size: 11px;
+  padding: 25px 0;
+}
+
+@media (max-width: 600px) {
+  .app { padding: 12px; }
+  .hero { padding: 24px; }
+  .hero-icon { width: 55px; height: 55px; }
+  .section-title { align-items: flex-start; }
+}
